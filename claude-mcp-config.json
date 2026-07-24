@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "roblox": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "/path/to/roblox-mcp-server",
+      "env": {
+        "ROBLOX_API_KEY": "your-api-key-here",
+        "ROBLOX_UNIVERSE_ID": "your-universe-id",
+        "ROBLOX_PLACE_ID": "your-place-id"
+      }
+    }
+  }
+}
