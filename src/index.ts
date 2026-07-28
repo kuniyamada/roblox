@@ -10,6 +10,7 @@ import { registerUserTools } from "./tools/users.js";
 import { registerGroupTools } from "./tools/groups.js";
 import { registerLuauTools } from "./tools/luau.js";
 import { registerAssetTools } from "./tools/assets.js";
+import { registerPlaceObjectTools } from "./tools/place-objects.js";
 
 const apiKey = process.env.ROBLOX_API_KEY;
 if (!apiKey) {
@@ -42,6 +43,7 @@ registerUserTools(server, getClient);
 registerGroupTools(server, getClient);
 registerLuauTools(server, getClient, defaultUniverseId, defaultPlaceId);
 registerAssetTools(server, getClient, defaultUniverseId);
+registerPlaceObjectTools(server, getClient, defaultUniverseId, defaultPlaceId);
 
 async function main() {
   const transport = new StdioServerTransport();
